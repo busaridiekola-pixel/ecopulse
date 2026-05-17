@@ -17,4 +17,4 @@ VITE_OWM_KEY=your_openweathermap_key
 ```
 
 ## Deploy
-Same as V1 — push to GitHub, import to Vercel, add VITE_OWM_KEY in environment variables.
+push to GitHub, import to Vercel, add VITE_OWM_KEY in environment variables.
